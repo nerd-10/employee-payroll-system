@@ -1,0 +1,20 @@
+[
+    {
+        "emp_id": 222,
+        "name": "kuy",
+        "department": "salees",
+        "hourly_wage": 2222.0,
+        "hours_worked": 2.0,
+        "salary": 4444.0,
+        "type": "PartTimeEmployee"
+    },
+    {
+        "emp_id": 232,
+        "name": "just",
+        "department": "cs",
+        "hourly_wage": null,
+        "hours_worked": null,
+        "salary": 12323.0,
+        "type": "FullTimeEmployee"
+    }
+]
